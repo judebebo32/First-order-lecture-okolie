@@ -1,0 +1,10 @@
+format: jb-book
+root: intro
+chapters:
+  - file: lecture_notes
+  - file: worked_examples
+  - file: mixing_tank_problem
+  - file: worksheet
+  - file: additional_questions
+  - file: standard_integrals
+  - file: notebooks/mixing_tank_solution

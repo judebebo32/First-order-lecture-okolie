@@ -1,0 +1,29 @@
+# Jupyter Book configuration
+# Documentation: https://jupyterbook.org/en/stable/customize/config.html
+
+title: First-Order Linear Differential Equations
+author: Jude A. Okolie
+logo: ""
+
+execute:
+  execute_notebooks: auto
+
+repository:
+  url: https://github.com/your-username/first-order-ode-workbook
+  path_to_book: ""
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_edit_page_button: true
+  home_page_in_navbar: true
+
+launch_buttons:
+  notebook_interface: jupyterlab
+  binderhub_url: "https://mybinder.org"
+
+sphinx:
+  config:
+    html_theme_options:
+      navigation_with_keys: true
